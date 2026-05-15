@@ -1,2 +1,0 @@
-# amalamukherjee
-About me
